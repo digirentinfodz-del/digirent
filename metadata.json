@@ -1,0 +1,6 @@
+{
+  "name": "منصة رقمية للإيجار الذكي",
+  "description": "المنصة الرقمية المتطورة للإيجار الذكي في الجزائر.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
